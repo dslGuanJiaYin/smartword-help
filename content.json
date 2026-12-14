@@ -1,0 +1,299 @@
+{
+  "zh-hans": {
+    "tag": "zh-Hans",
+    "language": "简体中文",
+    "app": "汉字学习",
+    "languageLabel": "选择语言",
+    "nav": "主导航",
+    "skip": "跳至正文",
+    "operator": "运营者",
+    "contact": "联系邮箱",
+    "updated": "更新于 2026 年 12 月 14 日",
+    "github": "GitHub 隐私声明",
+    "privacy": {
+      "title": "隐私政策",
+      "intro": "本政策适用于由黄朱华运营的「汉字学习」iPhone 和 iPad 应用及本支持网站。",
+      "sections": [
+        ["应用如何处理数据", "课程可离线使用，无需注册或登录。应用在设备上保存学习进度、练习状态和完成记录，以便你继续学习。应用不会将这些数据发送给运营者或第三方，也不使用广告、使用分析或跟踪工具。"],
+        ["麦克风与跟读录音", "当你主动开始跟读录音时，应用会请求麦克风权限。录音最长 30 秒，仅在设备上临时保存，用于跟读回放，不会上传或分享。切换汉字或离开读写练习时，应用会清理临时录音。你可以在系统设置中关闭麦克风权限，继续使用其他学习功能。"],
+        ["儿童隐私", "课程面向儿童。应用无需填写姓名、出生日期或联系方式，也不会从儿童使用应用的过程中收集个人信息。如果家长或监护人认为孩子通过支持邮箱提供了个人信息，可联系我们要求删除。"],
+        ["支持邮件与网站", "如果你主动发送邮件，运营者会收到你的邮箱地址、邮件正文及你选择附上的材料。这些资料用于回复和处理请求，在处理请求或履行法律义务所需期间内保留。邮件服务商负责传递和存储邮件。本网站没有表单、广告、分析工具或自设 Cookie。GitHub Pages 托管网站，GitHub 会出于安全目的记录和保存访客的 IP 地址。详见{github}。"],
+        ["删除数据与联系", "在设备上选择「删除 App」可以移除应用在该设备上保存的学习数据。对于隐私问题，或希望访问、更正或删除你通过邮件提供的信息，请联系 {email}。本政策更新时，此页面会显示最新版本和更新日期。"]
+      ]
+    },
+    "support": {
+      "title": "技术支持",
+      "intro": "使用「汉字学习」时遇到问题，或有课程和功能建议，可以通过邮箱联系运营者。",
+      "sections": [
+        ["反馈问题", "来信时请描述发生了什么、问题出现在哪一课或哪个练习，以及如何重现。设备型号、iOS 或 iPadOS 版本和应用版本有助于排查。请省略儿童姓名、照片和录音等个人资料。"],
+        ["可以离线学习吗？", "可以。课程、示范音频和练习随应用提供，无需下载安装额外教材或登录账号。"],
+        ["为什么无法录音或听到声音？", "先检查设备音量及当前声音输出设备。若无法跟读录音，请在系统设置中确认已授予「汉字学习」麦克风权限。权限关闭时，仍可听示范和完成其他练习。"],
+        ["学习进度可以转移吗？", "学习进度保存在当前设备上。应用不提供账号同步或进度导出。删除应用会移除设备中的学习进度。"]
+      ]
+    }
+  },
+  "en": {
+    "tag": "en",
+    "language": "English",
+    "app": "Learn Hanzi",
+    "languageLabel": "Choose a language",
+    "nav": "Main navigation",
+    "skip": "Skip to content",
+    "operator": "Operator",
+    "contact": "Contact email",
+    "updated": "Updated December 14, 2026",
+    "github": "GitHub Privacy Statement",
+    "privacy": {
+      "title": "Privacy Policy",
+      "intro": "This policy applies to Learn Hanzi for iPhone and iPad and to this support website, both operated by 黄朱华.",
+      "sections": [
+        ["Data in the app", "Lessons work offline, with no registration or sign-in. The app stores your learning progress, exercise state, and completion records on your device so you can pick up where you left off. It does not send this data to the operator or third parties and does not use advertising, usage analytics, or tracking tools."],
+        ["Microphone and pronunciation recordings", "The app asks for microphone permission when you start a pronunciation recording. Recordings last up to 30 seconds and are stored temporarily on your device for playback. They are not uploaded or shared. The app clears the temporary recording when you switch characters or leave the reading and writing exercise. You can turn off microphone access in Settings and continue using other learning features."],
+        ["Children’s privacy", "The lessons are designed for children. The app does not ask for names, dates of birth, or contact details, and it does not collect personal information from children through their use of the app. If you are a parent or guardian and believe a child provided personal information through the support email address, you can contact us to request its deletion."],
+        ["Support email and this website", "If you email the operator, they receive your email address, message, and any attachments you choose to send. This information is used to respond to and handle your request and kept for as long as needed to do so or to meet legal obligations. Email service providers deliver and store messages. This site has no forms, ads, analytics tools, or cookies set by the site itself. GitHub Pages hosts this site, and GitHub logs and stores visitors’ IP addresses for security purposes. See the {github}."],
+        ["Deleting data and contacting us", "Choose Delete App on your device to remove the learning data the app stores on that device. For privacy questions or requests to access, correct, or delete information you sent by email, contact {email}. Updates to this policy will appear on this page with a revised date."]
+      ]
+    },
+    "support": {
+      "title": "Technical Support",
+      "intro": "Email the operator for help with Learn Hanzi or to share feedback about lessons and features.",
+      "sections": [
+        ["Report a problem", "Describe what happened, which lesson or exercise you were using, and how to reproduce the issue. Your device model, iOS or iPadOS version, and app version help with troubleshooting. Please leave out personal information such as children’s names, photos, and recordings."],
+        ["Can I learn offline?", "Yes. Lessons, example audio, and exercises are included. There is no need to sign in or download extra lesson materials."],
+        ["Why can’t I record or hear audio?", "Check your device volume and current audio output. If pronunciation recording is unavailable, check that Learn Hanzi has microphone access in Settings. You can still play examples and complete other exercises with microphone access off."],
+        ["Can I transfer my learning progress?", "Progress is stored on the device you use. The app does not offer account syncing or progress export. Deleting the app removes the progress stored on that device."]
+      ]
+    }
+  },
+  "ja": {
+    "tag": "ja",
+    "language": "日本語",
+    "app": "中国語の漢字学習",
+    "languageLabel": "言語を選択",
+    "nav": "メインナビゲーション",
+    "skip": "本文へスキップ",
+    "operator": "運営者",
+    "contact": "お問い合わせメールアドレス",
+    "updated": "2026年12月14日更新",
+    "github": "GitHub プライバシーステートメント",
+    "privacy": {
+      "title": "プライバシーポリシー",
+      "intro": "本ポリシーは、黄朱华が運営する iPhone・iPad 用アプリ「中国語の漢字学習」と本サポートサイトに適用されます。",
+      "sections": [
+        ["アプリ内のデータ", "レッスンはオフラインで利用でき、登録やログインは不要です。続きから学習できるよう、学習の進捗、練習の状態、完了記録を端末内に保存します。これらのデータを運営者や第三者に送信することはなく、広告、利用状況の分析、追跡のためのツールも使用しません。"],
+        ["マイクと音読の録音", "音読の録音を開始すると、アプリがマイクの使用許可を求めます。録音は最長30秒で、再生のため端末内に一時保存されます。アップロードや共有は行いません。漢字を切り替えるか読み書き練習を終了すると、一時録音は消去されます。端末の設定でマイクの使用をオフにしても、ほかの学習機能は引き続き利用できます。"],
+        ["お子様のプライバシー", "レッスンはお子様向けです。アプリは氏名、生年月日、連絡先の入力を求めず、お子様がアプリを使うことで個人情報を収集することもありません。お子様がサポート窓口にメールで個人情報を送ったと思われる場合、保護者の方は削除を依頼できます。"],
+        ["サポートメールと本サイト", "運営者にメールを送信すると、メールアドレス、本文、ご自身で選んだ添付ファイルが届きます。これらはお問い合わせの対応や返信に使用し、対応または法的義務の履行に必要な期間保管します。メールサービス提供者がメールを配信・保存します。本サイトにフォーム、広告、アクセス解析ツールはなく、サイト独自の Cookie も設定しません。サイトをホスティングする GitHub Pages では、GitHub がセキュリティのために訪問者の IP アドレスを記録・保存します。詳細は{github}をご覧ください。"],
+        ["データの削除とお問い合わせ", "端末で「アプリを削除」を選ぶと、アプリがその端末に保存した学習データを消去できます。プライバシーについてのご質問や、メールで送信した情報の開示・訂正・削除のご依頼は、{email} までご連絡ください。ポリシーを変更した場合は、このページに最新版と更新日を掲載します。"]
+      ]
+    },
+    "support": {
+      "title": "テクニカルサポート",
+      "intro": "「中国語の漢字学習」の使い方に関するご質問や、レッスン・機能へのご意見は、運営者にメールでお送りください。",
+      "sections": [
+        ["不具合を報告する", "どのレッスンや練習で何が起きたか、再現手順をお知らせください。端末の機種名、iOS または iPadOS のバージョン、アプリのバージョンがあると確認がスムーズです。お子様の氏名、写真、録音などの個人情報は記載・添付しないでください。"],
+        ["オフラインで学習できますか？", "はい。レッスン、お手本の音声、練習はアプリに含まれています。ログインや教材の追加ダウンロードは不要です。"],
+        ["録音できない、または音が聞こえない場合は？", "端末の音量と音声出力先をご確認ください。音読を録音できない場合は、設定で「中国語の漢字学習」にマイクの使用が許可されているか確認してください。マイクをオフにしても、お手本の再生やほかの練習は利用できます。"],
+        ["学習の進み具合を別の端末に移せますか？", "学習の進捗は利用中の端末に保存されます。アカウント同期や進捗の書き出しには対応していません。アプリを削除すると、その端末の進捗も消去されます。"]
+      ]
+    }
+  },
+  "fr": {
+    "tag": "fr",
+    "language": "Français",
+    "app": "Apprendre les hanzi",
+    "languageLabel": "Choisir une langue",
+    "nav": "Navigation principale",
+    "skip": "Aller au contenu",
+    "operator": "Exploitant",
+    "contact": "Adresse e-mail de contact",
+    "updated": "Mis à jour le 14 décembre 2026",
+    "github": "Déclaration de confidentialité de GitHub",
+    "privacy": {
+      "title": "Politique de confidentialité",
+      "intro": "Cette politique s’applique à l’application Apprendre les hanzi pour iPhone et iPad et à ce site d’assistance, exploités par 黄朱华.",
+      "sections": [
+        ["Données dans l’application", "Les leçons sont accessibles hors ligne, sans inscription ni connexion. L’application conserve sur votre appareil votre progression, l’état des exercices et la liste des activités terminées pour vous permettre de reprendre votre apprentissage. Elle ne transmet pas ces données à l’exploitant ni à des tiers et n’utilise aucun outil de publicité, de mesure d’audience ou de suivi."],
+        ["Microphone et enregistrements de prononciation", "Lorsque vous lancez un enregistrement, l’application demande l’autorisation d’utiliser le microphone. Les enregistrements durent au maximum 30 secondes et restent temporairement sur l’appareil pour la réécoute, sans envoi ni partage. L’enregistrement temporaire est effacé lorsque vous changez de caractère ou quittez l’exercice de lecture et d’écriture. Vous pouvez désactiver le microphone dans Réglages et continuer à utiliser les autres fonctions."],
+        ["Vie privée des enfants", "Les leçons sont destinées aux enfants. L’application ne demande ni nom, ni date de naissance, ni coordonnées et ne collecte pas de données personnelles auprès des enfants qui l’utilisent. Si vous êtes parent ou représentant légal et pensez qu’un enfant nous a envoyé des données personnelles par e-mail, vous pouvez demander leur suppression."],
+        ["E-mails d’assistance et site web", "Si vous écrivez à l’exploitant, il reçoit votre adresse e-mail, votre message et les pièces jointes que vous choisissez d’envoyer. Ces informations servent à traiter votre demande et à y répondre. Elles sont conservées le temps nécessaire à ce traitement ou au respect d’obligations légales. Les prestataires de messagerie acheminent et stockent les messages. Ce site ne comporte ni formulaire, ni publicité, ni outil d’analyse et ne dépose pas ses propres cookies. Le site est hébergé par GitHub Pages. GitHub enregistre et conserve les adresses IP des visiteurs à des fins de sécurité. Consultez la {github}."],
+        ["Suppression des données et contact", "Choisissez « Supprimer l’app » sur votre appareil pour effacer les données d’apprentissage enregistrées par l’application sur cet appareil. Pour toute question ou demande d’accès, de rectification ou de suppression concernant les informations envoyées par e-mail, écrivez à {email}. Les mises à jour de cette politique sont publiées sur cette page avec leur date."]
+      ]
+    },
+    "support": {
+      "title": "Assistance technique",
+      "intro": "Écrivez à l’exploitant pour obtenir de l’aide avec Apprendre les hanzi ou donner votre avis sur les leçons et les fonctionnalités.",
+      "sections": [
+        ["Signaler un problème", "Décrivez ce qui s’est produit, la leçon ou l’exercice concerné et les étapes pour reproduire le problème. Le modèle de votre appareil et les versions d’iOS ou iPadOS et de l’application aident au diagnostic. Évitez d’inclure des données personnelles comme le nom, les photos ou la voix d’un enfant."],
+        ["Peut-on apprendre hors ligne ?", "Oui. Les leçons, les exemples audio et les exercices sont inclus dans l’application. Aucun compte ni téléchargement de matériel supplémentaire n’est nécessaire."],
+        ["Pourquoi ne puis-je pas enregistrer ou entendre le son ?", "Vérifiez le volume de l’appareil et la sortie audio sélectionnée. Si vous ne pouvez pas enregistrer votre prononciation, vérifiez dans Réglages qu’Apprendre les hanzi a accès au microphone. Sans cet accès, vous pouvez toujours écouter les exemples et faire les autres exercices."],
+        ["Puis-je transférer ma progression ?", "La progression est enregistrée sur l’appareil utilisé. L’application ne propose ni synchronisation par compte ni export de la progression. La suppression de l’application efface la progression enregistrée sur cet appareil."]
+      ]
+    }
+  },
+  "es": {
+    "tag": "es",
+    "language": "Español",
+    "app": "Aprende hanzi",
+    "languageLabel": "Elegir idioma",
+    "nav": "Navegación principal",
+    "skip": "Ir al contenido",
+    "operator": "Responsable",
+    "contact": "Correo de contacto",
+    "updated": "Actualizada el 14 de diciembre de 2026",
+    "github": "Declaración de privacidad de GitHub",
+    "privacy": {
+      "title": "Política de privacidad",
+      "intro": "Esta política se aplica a Aprende hanzi para iPhone y iPad y a este sitio de soporte, ambos gestionados por 黄朱华.",
+      "sections": [
+        ["Datos de la aplicación", "Las lecciones se pueden usar sin conexión, sin registrarse ni iniciar sesión. La aplicación guarda en el dispositivo tu progreso, el estado de los ejercicios y las actividades completadas para que puedas retomar el aprendizaje. No envía estos datos al responsable ni a terceros y no utiliza herramientas de publicidad, análisis de uso o seguimiento."],
+        ["Micrófono y grabaciones de pronunciación", "Al iniciar una grabación, la aplicación solicita permiso para usar el micrófono. Las grabaciones duran hasta 30 segundos y se guardan temporalmente en el dispositivo para escucharlas. No se suben ni se comparten. La aplicación borra la grabación temporal al cambiar de carácter o salir del ejercicio de lectura y escritura. Puedes desactivar el micrófono en los ajustes del dispositivo y seguir usando las demás funciones."],
+        ["Privacidad de menores", "Las lecciones están diseñadas para niños. La aplicación no pide nombres, fechas de nacimiento ni datos de contacto, ni recopila datos personales de los menores que la usan. Si eres su padre, madre o tutor y crees que un menor nos ha enviado datos personales por correo, puedes solicitar que los eliminemos."],
+        ["Correo de soporte y sitio web", "Si escribes al responsable, este recibe tu dirección de correo, el mensaje y los archivos que decidas adjuntar. Estos datos se usan para gestionar y responder a tu solicitud y se conservan durante el tiempo necesario para ello o para cumplir obligaciones legales. Los proveedores de correo entregan y almacenan los mensajes. El sitio no incluye formularios, publicidad ni herramientas de análisis y no establece cookies propias. El sitio se aloja en GitHub Pages. GitHub registra y almacena las direcciones IP de los visitantes por motivos de seguridad. Consulta la {github}."],
+        ["Eliminación de datos y contacto", "Elige «Eliminar app» en tu dispositivo para borrar los datos de aprendizaje guardados en él por la aplicación. Si tienes preguntas sobre privacidad o quieres acceder a los datos que enviaste por correo, corregirlos o solicitar su eliminación, escribe a {email}. Las actualizaciones de esta política se publican en esta página con la fecha correspondiente."]
+      ]
+    },
+    "support": {
+      "title": "Soporte técnico",
+      "intro": "Escribe al responsable si necesitas ayuda con Aprende hanzi o deseas hacer sugerencias sobre las lecciones o funciones.",
+      "sections": [
+        ["Informar de un problema", "Describe lo que ocurrió, en qué lección o ejercicio pasó y cómo se puede reproducir. Indicar el modelo del dispositivo y las versiones de iOS o iPadOS y de la app ayuda a identificar el problema. Evita incluir datos personales como nombres, fotos o grabaciones de menores."],
+        ["¿Puedo aprender sin conexión?", "Sí. Las lecciones, los audios de ejemplo y los ejercicios vienen incluidos. No necesitas iniciar sesión ni descargar materiales adicionales."],
+        ["¿Por qué no puedo grabar o escuchar el audio?", "Comprueba el volumen y la salida de audio del dispositivo. Si no puedes grabar tu pronunciación, verifica en los ajustes que Aprende hanzi tenga acceso al micrófono. Aunque lo desactives, puedes escuchar los ejemplos y realizar los demás ejercicios."],
+        ["¿Puedo transferir mi progreso?", "El progreso se guarda en el dispositivo que estás usando. La aplicación no permite sincronizarlo mediante una cuenta ni exportarlo. Al eliminar la aplicación, se borra el progreso guardado en ese dispositivo."]
+      ]
+    }
+  },
+  "pt": {
+    "tag": "pt",
+    "language": "Português",
+    "app": "Aprenda hanzi",
+    "languageLabel": "Escolher idioma",
+    "nav": "Navegação principal",
+    "skip": "Ir para o conteúdo",
+    "operator": "Responsável",
+    "contact": "E-mail de contato",
+    "updated": "Atualizada em 14 de dezembro de 2026",
+    "github": "Declaração de Privacidade do GitHub",
+    "privacy": {
+      "title": "Política de Privacidade",
+      "intro": "Esta política se aplica ao Aprenda hanzi para iPhone e iPad e a este site de suporte, ambos sob responsabilidade de 黄朱华.",
+      "sections": [
+        ["Dados no aplicativo", "As lições funcionam offline e não exigem cadastro nem login. O aplicativo salva no dispositivo o progresso, o estado dos exercícios e o registro das atividades concluídas para você continuar de onde parou. Esses dados não são enviados ao responsável nem a terceiros. O aplicativo não usa ferramentas de publicidade, análise de uso ou rastreamento."],
+        ["Microfone e gravações de pronúncia", "Quando você inicia uma gravação, o aplicativo solicita permissão para usar o microfone. As gravações duram até 30 segundos e ficam temporariamente no dispositivo para reprodução. Elas não são enviadas nem compartilhadas. A gravação temporária é apagada quando você troca de caractere ou sai do exercício de leitura e escrita. Você pode desativar o acesso ao microfone nos ajustes do dispositivo e continuar usando os outros recursos de aprendizagem."],
+        ["Privacidade das crianças", "As lições são destinadas a crianças. O aplicativo não solicita nome, data de nascimento ou dados de contato e não coleta dados pessoais das crianças que o utilizam. Se você for pai, mãe ou responsável e acreditar que uma criança enviou dados pessoais por e-mail ao suporte, entre em contato para solicitar a exclusão."],
+        ["E-mail de suporte e site", "Ao escrever para o responsável, você envia seu endereço de e-mail, a mensagem e os anexos que decidir incluir. Essas informações são usadas para tratar e responder à solicitação e são mantidas pelo tempo necessário para isso ou para cumprir obrigações legais. Os prestadores de serviços de e-mail entregam e armazenam as mensagens. Este site não contém formulários, anúncios nem ferramentas de análise e não define cookies próprios. A hospedagem é feita pelo GitHub Pages. O GitHub registra e armazena os endereços IP dos visitantes para fins de segurança. Consulte a {github}."],
+        ["Exclusão de dados e contato", "Escolha «Apagar App» no dispositivo para remover os dados de aprendizagem salvos nele pelo aplicativo. Para dúvidas sobre privacidade ou para acessar, corrigir ou solicitar a exclusão de informações enviadas por e-mail, escreva para {email}. As atualizações desta política serão publicadas nesta página com a respectiva data."]
+      ]
+    },
+    "support": {
+      "title": "Suporte técnico",
+      "intro": "Envie um e-mail ao responsável se precisar de ajuda com o Aprenda hanzi ou quiser dar sugestões sobre lições e funcionalidades.",
+      "sections": [
+        ["Relatar um problema", "Conte o que ocorreu, em qual lição ou exercício e quais são os passos para reproduzir o problema. O modelo do dispositivo e as versões do iOS ou iPadOS e do aplicativo ajudam a investigar. Evite incluir dados pessoais como nomes, fotos ou gravações de crianças."],
+        ["Posso aprender offline?", "Sim. As lições, os áudios de exemplo e os exercícios já vêm no aplicativo. Não é preciso entrar em uma conta nem baixar material adicional."],
+        ["Por que não consigo gravar ou ouvir o áudio?", "Verifique o volume e a saída de áudio selecionada no dispositivo. Se não conseguir gravar a pronúncia, confira nos ajustes se o Aprenda hanzi tem acesso ao microfone. Mesmo com a permissão desativada, você pode ouvir os exemplos e fazer os outros exercícios."],
+        ["Posso transferir meu progresso?", "O progresso fica no dispositivo que você está usando. O aplicativo não oferece sincronização por conta nem exportação do progresso. Apagar o aplicativo remove o progresso salvo naquele dispositivo."]
+      ]
+    }
+  },
+  "ar": {
+    "tag": "ar",
+    "language": "العربية",
+    "app": "تعلّم الأحرف الصينية",
+    "languageLabel": "اختر اللغة",
+    "nav": "التنقل الرئيسي",
+    "skip": "انتقل إلى المحتوى",
+    "operator": "جهة التشغيل",
+    "contact": "البريد الإلكتروني للتواصل",
+    "updated": "آخر تحديث في ١٤ ديسمبر ٢٠٢٦",
+    "github": "بيان خصوصية GitHub",
+    "privacy": {
+      "title": "سياسة الخصوصية",
+      "intro": "تنطبق هذه السياسة على تطبيق «تعلّم الأحرف الصينية» لأجهزة iPhone وiPad وعلى موقع الدعم هذا. يتولى 黄朱华 تشغيل التطبيق والموقع.",
+      "sections": [
+        ["البيانات في التطبيق", "تعمل الدروس دون اتصال بالإنترنت ولا تتطلب إنشاء حساب أو تسجيل الدخول. يحفظ التطبيق تقدم التعلم وحالة التمارين وسجل الأنشطة المكتملة على جهازك لتتمكن من المتابعة من حيث توقفت. ولا يرسل هذه البيانات إلى جهة التشغيل أو إلى أطراف أخرى، ولا يستخدم أدوات الإعلانات أو تحليلات الاستخدام أو التتبع."],
+        ["الميكروفون وتسجيلات النطق", "عند بدء تسجيل النطق، يطلب التطبيق إذن استخدام الميكروفون. تصل مدة التسجيل إلى ٣٠ ثانية، ويُحفظ مؤقتًا على الجهاز لتتمكن من سماعه. لا تُرفع التسجيلات ولا تُشارك. يحذف التطبيق التسجيل المؤقت عند الانتقال إلى حرف آخر أو مغادرة تمرين القراءة والكتابة. يمكنك إيقاف إذن الميكروفون في إعدادات الجهاز ومواصلة استخدام ميزات التعلم الأخرى."],
+        ["خصوصية الأطفال", "الدروس مخصصة للأطفال. لا يطلب التطبيق الاسم أو تاريخ الميلاد أو معلومات الاتصال، ولا يجمع معلومات شخصية من الأطفال أثناء استخدامهم له. إذا كنت ولي أمر أو وصيًا وتعتقد أن طفلًا أرسل معلومات شخصية إلى بريد الدعم، يمكنك التواصل معنا لطلب حذفها."],
+        ["بريد الدعم والموقع الإلكتروني", "إذا راسلت جهة التشغيل، فستتلقى عنوان بريدك الإلكتروني ونص رسالتك وأي مرفقات تختار إرسالها. تُستخدم هذه المعلومات لمعالجة طلبك والرد عليه، ويُحتفظ بها طوال المدة اللازمة لذلك أو للوفاء بالالتزامات القانونية. يتولى مزوّدو البريد الإلكتروني إيصال الرسائل وتخزينها. لا يتضمن هذا الموقع نماذج أو إعلانات أو أدوات تحليلات، ولا يعيّن ملفات تعريف ارتباط خاصة به. تستضيف GitHub Pages هذا الموقع، وتسجّل GitHub عناوين IP للزوار وتحتفظ بها لأغراض أمنية. راجع {github}."],
+        ["حذف البيانات والتواصل", "اختر «حذف التطبيق» على جهازك لإزالة بيانات التعلم التي حفظها التطبيق عليه. للاستفسارات المتعلقة بالخصوصية أو لطلب الوصول إلى المعلومات التي أرسلتها بالبريد الإلكتروني أو تصحيحها أو حذفها، راسل {email}. ننشر النسخة المحدّثة من هذه السياسة على هذه الصفحة مع تاريخ تحديثها."]
+      ]
+    },
+    "support": {
+      "title": "الدعم الفني",
+      "intro": "راسل جهة التشغيل عبر البريد الإلكتروني للمساعدة في استخدام «تعلّم الأحرف الصينية» أو لتقديم اقتراحات بشأن الدروس والميزات.",
+      "sections": [
+        ["الإبلاغ عن مشكلة", "صف ما حدث وحدد الدرس أو التمرين والخطوات التي تؤدي إلى تكرار المشكلة. يساعد ذكر طراز الجهاز وإصدار iOS أو iPadOS وإصدار التطبيق في تشخيصها. يُرجى تجنّب إرسال معلومات شخصية مثل أسماء الأطفال أو صورهم أو تسجيلاتهم."],
+        ["هل يمكنني التعلم دون اتصال بالإنترنت؟", "نعم. يتضمن التطبيق الدروس والمقاطع الصوتية النموذجية والتمارين. لا يلزم تسجيل الدخول أو تنزيل مواد دراسية إضافية."],
+        ["لماذا لا أستطيع التسجيل أو سماع الصوت؟", "تحقق من مستوى الصوت ومخرج الصوت المحدد على جهازك. إذا تعذّر تسجيل النطق، فتأكد في الإعدادات من أن تطبيق «تعلّم الأحرف الصينية» لديه إذن استخدام الميكروفون. عند إيقاف الإذن، يظل بإمكانك الاستماع إلى الأمثلة وإكمال التمارين الأخرى."],
+        ["هل يمكنني نقل تقدمي في التعلّم؟", "يُحفظ التقدم على الجهاز الذي تستخدمه. لا يوفّر التطبيق مزامنة عبر حساب أو تصديرًا لبيانات التقدم. يؤدي حذف التطبيق إلى إزالة بيانات التقدم المحفوظة على ذلك الجهاز."]
+      ]
+    }
+  },
+  "ko": {
+    "tag": "ko",
+    "language": "한국어",
+    "app": "중국어 한자 학습",
+    "languageLabel": "언어 선택",
+    "nav": "주 메뉴",
+    "skip": "본문으로 건너뛰기",
+    "operator": "운영자",
+    "contact": "문의 이메일",
+    "updated": "2026년 12월 14일 업데이트",
+    "github": "GitHub 개인정보 처리방침",
+    "privacy": {
+      "title": "개인정보 처리방침",
+      "intro": "이 방침은 黄朱华가 운영하는 iPhone 및 iPad용 ‘중국어 한자 학습’ 앱과 이 지원 웹사이트에 적용됩니다.",
+      "sections": [
+        ["앱에서 처리하는 데이터", "수업은 오프라인에서 이용할 수 있으며 가입이나 로그인이 필요하지 않습니다. 앱은 학습을 이어갈 수 있도록 학습 진도, 연습 상태 및 완료 기록을 기기에 저장합니다. 이 데이터는 운영자나 제3자에게 전송되지 않으며, 앱은 광고, 이용 분석 또는 추적 도구를 사용하지 않습니다."],
+        ["마이크 및 발음 녹음", "따라 읽기 녹음을 시작할 때 앱이 마이크 사용 권한을 요청합니다. 녹음은 최대 30초이며 다시 듣기 위해 기기에 임시로 저장됩니다. 녹음 파일은 업로드되거나 공유되지 않습니다. 다른 한자로 이동하거나 읽기·쓰기 연습을 나가면 임시 녹음이 삭제됩니다. 기기 설정에서 마이크 권한을 끈 상태로 다른 학습 기능을 계속 사용할 수 있습니다."],
+        ["어린이 개인정보 보호", "수업은 어린이를 대상으로 합니다. 앱은 이름, 생년월일, 연락처를 요구하지 않으며 어린이가 앱을 사용하는 과정에서 개인정보를 수집하지 않습니다. 어린이가 지원 이메일로 개인정보를 보냈다고 판단하는 부모 또는 보호자는 삭제를 요청할 수 있습니다."],
+        ["지원 이메일 및 웹사이트", "운영자에게 이메일을 보내면 이메일 주소, 메시지, 선택해 첨부한 파일이 전달됩니다. 이 정보는 문의를 처리하고 답변하는 데 사용하며, 처리 또는 법적 의무 이행에 필요한 기간 동안 보관합니다. 이메일 서비스 제공업체가 이메일을 전달하고 저장합니다. 이 사이트에는 양식, 광고, 분석 도구가 없으며 사이트 자체 쿠키를 설정하지 않습니다. 사이트는 GitHub Pages에서 호스팅되며, GitHub는 보안을 위해 방문자의 IP 주소를 기록하고 저장합니다. 자세한 내용은 {github}을 확인하세요."],
+        ["데이터 삭제 및 문의", "기기에서 ‘앱 삭제’를 선택하면 앱이 해당 기기에 저장한 학습 데이터를 지울 수 있습니다. 개인정보에 대한 질문이나 이메일로 보낸 정보의 열람, 정정 및 삭제 요청은 {email}으로 보내 주세요. 방침이 변경되면 이 페이지에 최신 내용과 업데이트 날짜를 게시합니다."]
+      ]
+    },
+    "support": {
+      "title": "기술 지원",
+      "intro": "‘중국어 한자 학습’ 이용에 도움이 필요하거나 수업 및 기능 관련 의견을 전하려면 운영자에게 이메일을 보내 주세요.",
+      "sections": [
+        ["문제 신고", "어떤 문제가 발생했는지, 어느 수업 또는 연습에서 발생했는지, 재현 방법은 무엇인지 알려 주세요. 기기 모델, iOS 또는 iPadOS 버전, 앱 버전이 있으면 원인 파악에 도움이 됩니다. 어린이의 이름, 사진, 음성 녹음과 같은 개인정보는 넣지 말아 주세요."],
+        ["오프라인에서도 학습할 수 있나요?", "네. 수업, 예시 음성, 연습이 앱에 포함되어 있습니다. 로그인하거나 추가 교재를 다운로드할 필요가 없습니다."],
+        ["녹음이 안 되거나 소리가 들리지 않으면 어떻게 하나요?", "기기의 음량과 오디오 출력 장치를 확인해 주세요. 따라 읽기 녹음이 되지 않으면 설정에서 ‘중국어 한자 학습’에 마이크 권한이 있는지 확인해 주세요. 마이크 권한을 끈 상태로도 예시 음성을 듣고 다른 연습을 할 수 있습니다."],
+        ["학습 진도를 다른 기기로 옮길 수 있나요?", "학습 진도는 사용 중인 기기에 저장됩니다. 앱은 계정 동기화나 진도 내보내기를 지원하지 않습니다. 앱을 삭제하면 해당 기기에 저장된 진도도 삭제됩니다."]
+      ]
+    }
+  },
+  "ru": {
+    "tag": "ru",
+    "language": "Русский",
+    "app": "Учим иероглифы",
+    "languageLabel": "Выбрать язык",
+    "nav": "Основная навигация",
+    "skip": "Перейти к содержанию",
+    "operator": "Оператор",
+    "contact": "Электронная почта",
+    "updated": "Обновлено 14 декабря 2026 г.",
+    "github": "Заявление GitHub о конфиденциальности",
+    "privacy": {
+      "title": "Политика конфиденциальности",
+      "intro": "Эта политика распространяется на приложение «Учим иероглифы» для iPhone и iPad и на этот сайт поддержки. Приложением и сайтом управляет 黄朱华.",
+      "sections": [
+        ["Данные в приложении", "Уроки доступны без интернета, регистрации и входа в аккаунт. Приложение хранит прогресс, состояние упражнений и сведения о выполненных заданиях на устройстве, чтобы вы могли продолжить обучение с того же места. Эти данные не передаются оператору или третьим лицам. Приложение не использует рекламу, аналитику использования или средства отслеживания."],
+        ["Микрофон и записи произношения", "При запуске записи приложение запрашивает разрешение на использование микрофона. Запись длится до 30 секунд и временно сохраняется на устройстве для прослушивания. Записи не загружаются в интернет и не передаются другим лицам. Приложение удаляет временную запись при переходе к другому иероглифу или выходе из упражнения по чтению и письму. Можно отключить доступ к микрофону в настройках устройства и продолжить пользоваться другими функциями."],
+        ["Конфиденциальность детей", "Уроки предназначены для детей. Приложение не запрашивает имена, даты рождения или контактные данные и не собирает персональные данные детей при использовании приложения. Если вы родитель или опекун и считаете, что ребёнок отправил персональные данные на почту поддержки, вы можете запросить их удаление."],
+        ["Почта поддержки и сайт", "Когда вы пишете оператору, он получает ваш адрес электронной почты, сообщение и выбранные вами вложения. Эти сведения используются для обработки запроса и ответа на него и хранятся столько, сколько необходимо для этих целей или исполнения требований закона. Почтовые службы доставляют и хранят письма. На сайте нет форм, рекламы или инструментов аналитики, и сайт не устанавливает собственные файлы cookie. Сайт размещён на GitHub Pages. GitHub записывает и хранит IP-адреса посетителей в целях безопасности. Подробнее см. {github}."],
+        ["Удаление данных и связь с нами", "Выберите «Удалить приложение» на устройстве, чтобы стереть сохранённые на нём данные об обучении. По вопросам конфиденциальности или для доступа к сведениям, отправленным по почте, их исправления или удаления напишите на {email}. Обновлённая политика и дата обновления публикуются на этой странице."]
+      ]
+    },
+    "support": {
+      "title": "Техническая поддержка",
+      "intro": "Напишите оператору, если вам нужна помощь с приложением «Учим иероглифы» или вы хотите предложить улучшения для уроков и функций.",
+      "sections": [
+        ["Сообщить о проблеме", "Опишите, что произошло, на каком уроке или в каком упражнении, и какие действия приводят к проблеме. Укажите модель устройства, версию iOS или iPadOS и версию приложения. Не отправляйте персональные данные детей, в том числе имена, фотографии и голосовые записи."],
+        ["Можно ли учиться без интернета?", "Да. Уроки, примеры произношения и упражнения входят в приложение. Вход в аккаунт и загрузка дополнительных материалов не требуются."],
+        ["Почему не удаётся записать голос или услышать звук?", "Проверьте громкость и выбранное устройство вывода звука. Если записать произношение не получается, убедитесь в настройках, что у приложения «Учим иероглифы» есть доступ к микрофону. Запрет доступа не мешает слушать примеры и выполнять остальные упражнения."],
+        ["Можно ли перенести прогресс?", "Прогресс хранится на том устройстве, которым вы пользуетесь. В приложении нет синхронизации через аккаунт или экспорта прогресса. При удалении приложения сохранённый на устройстве прогресс стирается."]
+      ]
+    }
+  }
+}
