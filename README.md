@@ -16,8 +16,8 @@ python3 -m http.server 8000 --directory dist
 ## 发布到 GitHub Pages
 
 1. 创建一个独立的公开 GitHub 仓库，例如 `smartword-help`。将本目录的内容放在该仓库的 `main` 分支根目录，包括隐藏的 `.github/` 和 `.gitignore`。
-2. 在仓库的 **Settings → Pages → Build and deployment → Source** 中选择 **GitHub Actions**。
-3. 在 **Actions** 页面运行 **发布上架网站**。以后推送更新到 `main` 会自动发布。
+2. 在仓库的 **Settings → Pages → Build and deployment → Source** 中选择 **Deploy from a branch**，分支选择 `main`，目录选择 `/ (root)`，然后保存。
+3. GitHub Pages 会直接发布 `main` 根目录中已生成的静态页面。更新文案或样式后，先在本地运行 `python3 build.py`，再提交生成的 `dist` 内容到仓库根目录。
 4. 部署成功后，从 Pages 设置页复制站点网址。站点网址通常为 `https://<账号>.github.io/<仓库名>/`。下表中的路径与该网址拼接后可用于 App Store Connect。通用入口为 `privacy/` 和 `support/`。
 
 | 语言 | Privacy Policy URL 路径 | Support URL 路径 |
